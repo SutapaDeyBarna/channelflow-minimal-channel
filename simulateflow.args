@@ -1,0 +1,4 @@
+Tue Feb 10 16:12:35 2026	3796	/home/sutapa/channelflow/build/programs/simulateflow [OPTIONS...] 
+Sun Feb 15 12:41:30 2026	813	/home/sutapa/channelflow/build/programs/simulateflow -T 20 -dt 0.05 -s 10 -o data -l u u0.nc 
+Thu Feb 26 13:56:39 2026	456	/home/sutapa/channelflow/build/programs/simulateflow longrun.args 
+Thu Feb 26 13:59:17 2026	471	/home/sutapa/channelflow/build/programs/simulateflow -T 200 -dt 0.05 -s 10 -dT 1 -o data -l u u0.nc 
